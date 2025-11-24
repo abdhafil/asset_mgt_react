@@ -1,0 +1,52 @@
+# ---------------------
+# Node Modules
+# ---------------------
+node_modules/
+**/node_modules/
+
+# ---------------------
+# Build Output
+# ---------------------
+dist/
+build/
+
+# ---------------------
+# Environment Variables
+# ---------------------
+.env
+.env.local
+.env.development
+.env.production
+
+# ---------------------
+# Logs
+# ---------------------
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# ---------------------
+# OS / Editor Files
+# ---------------------
+.DS_Store
+Thumbs.db
+*.swp
+
+# ---------------------
+# Prisma
+# ---------------------
+server/prisma/dev.db
+server/prisma/dev.db-journal
+
+# ---------------------
+# Uploaded Images (Backend Uploads)
+# ---------------------
+server/uploads/
+
+# ---------------------
+# Vite Cache
+# ---------------------
+client/.vite/
